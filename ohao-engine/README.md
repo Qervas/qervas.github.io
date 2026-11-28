@@ -1,6 +1,6 @@
 # OHAO Engine, Demo Booth
 
-Interview-ready **visual pitch** for [OHAO Engine](https://github.com/Qervas/ohao_engine).  
+Interview-ready **visual pitch** for [OHAO Engine](https://qervas.github.io/ohao_engine_showcase/) (its source is private for now).  
 Same format as the Neural Capture demo: scroll story + drag compares + keyboard beats.  
 **Not** the visual textbook under `site/`.
 

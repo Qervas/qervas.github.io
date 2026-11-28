@@ -169,6 +169,7 @@ export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("src/js");
   eleventyConfig.addPassthroughCopy("src/assets");
   eleventyConfig.addPassthroughCopy("src/data");
+  eleventyConfig.addPassthroughCopy("src/robots.txt");
   eleventyConfig.addPassthroughCopy({ "neural-capture": "neural-capture" });
   eleventyConfig.addPassthroughCopy({ "ohao-engine": "ohao-engine" });
 
