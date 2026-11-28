@@ -172,6 +172,7 @@ export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("src/robots.txt");
   eleventyConfig.addPassthroughCopy({ "neural-capture": "neural-capture" });
   eleventyConfig.addPassthroughCopy({ "ohao-engine": "ohao-engine" });
+  eleventyConfig.addPassthroughCopy({ "ohao_engine": "ohao_engine" });   // the old book address: a redirect to the showcase's book
 
   eleventyConfig.addWatchTarget("src/css");
   eleventyConfig.addWatchTarget("src/js");
