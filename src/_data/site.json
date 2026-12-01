@@ -4,8 +4,8 @@
   "aka": "Frank",
   "handle": "@qervas",
   "url": "https://qervas.github.io",
-  "description": "I build 3D engines, GPU physics pipelines, and agent systems that verify their own work — from C++/Vulkan/CUDA and 3DGS+MLS-MPM to OpenUSD/MuJoCo verification tooling (NIUA, my open-source side project). Open to full-time Graphics, Simulation, Physical AI, or AI Systems roles.",
-  "ogDescription": "3D engines, GPU physics (C++/Vulkan/CUDA/Warp/3DGS), and verifiable agent tooling (OpenUSD/MuJoCo). Open to full-time engineering roles.",
+  "description": "I build 3D engines, GPU physics solvers, and verifiable simulation tooling — currently Ohao Engine (C++20/Vulkan/Slang with OpenPBR and ray-traced GI) and NIUA (WebGPU MLS-MPM fluid + hollow SDF workbench, OpenUSD/MuJoCo verification, and Hugging Face robotics datasets). Open to full-time Graphics, Simulation, Physical AI, or AI Systems roles.",
+  "ogDescription": "3D engines (C++20/Vulkan/Slang), GPU MLS-MPM physics (CUDA/WebGPU/Warp), and verifiable OpenUSD/MuJoCo simulation tooling & datasets. Open to full-time roles.",
   "ogImage": "https://qervas.github.io/assets/profile/avatar.jpg",
   "ogImageAlt": "Shaoxuan Yin",
   "author": "Shaoxuan (Frank) Yin"

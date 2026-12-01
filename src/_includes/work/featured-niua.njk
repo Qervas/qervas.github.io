@@ -1,13 +1,20 @@
-      <div class="project-grid">
-        <article class="project-item" id="post-niua">
-          <div class="project-body">
-            <h3>NIUA &amp; OpenUSD Physics Gate</h3>
-            <div class="meta">Personal open-source lab · OpenUSD · MuJoCo · Rust · MCP · Modal</div>
-            <p>Personal engineering project exploring verifiable 3D for agents: an agent submits a robot description, articulated scene, humanoid motion clip, or 3D prop; NIUA validates it against typed physics contracts in Rust, Pixar OpenUSD (<code>usd-core</code> / <code>UsdPhysics</code>), and CPU MuJoCo (<code>simcheck</code> + kinematic joint sweeps) and returns an Ed25519-signed receipt. Open-source components ship as <code>OhaoTech/articulate</code> (OpenUSD/URDF/MJCF emitters, CPU validator, and GLB-to-OpenUSD mesh wrapper) and <code>OhaoTech/niua-deploy</code> (GPU-snapshot Modal serving recipes). Simulation only; no hardware tested.</p>
-            <div class="project-tags"><span class="project-tag">OpenUSD</span><span class="project-tag">MuJoCo</span><span class="project-tag">Rust</span><span class="project-tag">Agents</span></div>
-            <a href="https://ohao.tech/niua" target="_blank" rel="noopener">Live playground ↗</a>
-            <a href="https://github.com/OhaoTech/articulate" target="_blank" rel="noopener">OpenUSD gate ↗</a>
-            <a href="https://github.com/OhaoTech/niua-deploy" target="_blank" rel="noopener">GPU recipes ↗</a>
+      <article class="project-item" id="post-niua">
+        <div class="project-media-stack">
+          <img class="project-thumb" src="/assets/proof/niua_pour_sim.webp" alt="Franka Emika Panda grasping a ceramic teapot and pouring fluid into a clear glass mug against a verified hollow collider" loading="lazy" width="560" height="350" />
+          <div class="project-media-row">
+            <img src="/assets/proof/niua_openusd_pack.webp" alt="Sim-ready OpenUSD and MuJoCo household manipulation objects dataset" loading="lazy" />
+            <img src="/assets/proof/niua_robots_v2.webp" alt="Real industrial robot repair benchmark across 16 open-source robots" loading="lazy" />
           </div>
-        </article>
-      </div>
+        </div>
+        <div class="project-body">
+          <h3>NIUA · WebGPU Physics, OpenUSD Verification &amp; Datasets</h3>
+          <div class="meta">Current · WebGPU (WGSL MLS-MPM) · Rust · OpenUSD · MuJoCo · Hugging Face · MCP</div>
+          <p>Interactive physics engine and OpenUSD verification platform for robotics &amp; simulation (live at <code>ohao.tech</code>). Ships a live <strong>WebGPU 3D MLS-MPM + Screen-Space Fluid Rendering</strong> workbench (64³ atomic grid, up to 80K particles across Water, Honey, Jelly, and Sand, toggling hollow 3D SDF cavities against naive convex hulls), a deterministic <strong>Rust + Pixar OpenUSD + CPU MuJoCo</strong> verification gate with Ed25519-signed receipts over MCP (<code>OhaoTech/articulate</code>), and two verified Hugging Face datasets: 36 sim-ready OpenUSD objects (<code>niua-openusd-sim-objects-v1</code>) and 16 real industrial robots (<code>niua-physics-repair-v2</code>). Simulation only; no hardware tested.</p>
+          <div class="project-tags"><span class="project-tag">WebGPU</span><span class="project-tag">MLS-MPM</span><span class="project-tag">OpenUSD</span><span class="project-tag">Rust</span><span class="project-tag">Robotics</span></div>
+          <a href="https://ohao.tech/niua/sim" target="_blank" rel="noopener">Live WebGPU Sim ↗</a>
+          <a href="https://ohao.tech/" target="_blank" rel="noopener">Platform ↗</a>
+          <a href="https://huggingface.co/datasets/Qervas/niua-openusd-sim-objects-v1" target="_blank" rel="noopener">OpenUSD Objects (HF) ↗</a>
+          <a href="https://huggingface.co/datasets/Qervas/niua-physics-repair-v2" target="_blank" rel="noopener">Robot Benchmark v2 (HF) ↗</a>
+          <a href="https://github.com/OhaoTech/articulate" target="_blank" rel="noopener">OhaoTech/articulate ↗</a>
+        </div>
+      </article>
