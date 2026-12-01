@@ -8,9 +8,9 @@
         </div>
         <div class="project-body">
           <h3>Ohao Engine</h3>
-          <div class="meta">C++20 · Vulkan 1.3 · Slang · ray-traced and baked GI · ECS · MCP</div>
-          <p>Ohao is my C++20/Vulkan game engine, about 120K lines, written solo. The renderer mixes baked and ray-traced global illumination, and a path tracer referees every lighting change. When a wall breaks, the light follows within 17 frames, and a background rebake takes over. Agents drive the whole engine over MCP: they load, edit, play, capture and bake scenes. The source is private for now, because public code is scraped into AI training data. The renders and the book are public.</p>
-          <div class="project-tags"><span class="project-tag">Graphics</span></div>
+          <div class="meta">Current flagship · C++20 · Vulkan 1.3 · Slang · OpenPBR 1.1 · RT &amp; Baked GI · Jolt · MCP</div>
+          <p>Ohao is my active frontier C++20/Vulkan engine (~120K+ lines, written solo). It pairs an OpenPBR 1.1.1 real-time hybrid deferred renderer (GPU-driven Hi-Z meshlets, ReSTIR DI, mixed baked &amp; ray-traced global illumination with fast tile rebake) with its own reference path tracer (Markov Chain path guiding + manifold caustics) and deterministic Jolt Physics step. AI agents drive every subsystem over a 76-tool MCP control surface with exact snapshot replay. The source is private for now; the renders and engineering book are public.</p>
+          <div class="project-tags"><span class="project-tag">Graphics</span><span class="project-tag">Engine</span><span class="project-tag">Agents</span></div>
           <a href="https://qervas.github.io/ohao_engine_showcase/" target="_blank" rel="noopener">Showcase ↗</a>
           <a href="https://qervas.github.io/ohao_engine_showcase/book/" target="_blank" rel="noopener">Book ↗</a>
         </div>
