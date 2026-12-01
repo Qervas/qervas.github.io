@@ -1,9 +1,15 @@
       <article class="project-item" id="post-ohao">
-        <img class="project-thumb" src="/assets/proof/ohao_helmet.jpg" alt="Ohao Engine rendering core, path-traced helmet" loading="lazy" width="1280" height="720" />
+        <div class="project-media-stack">
+          <img class="project-thumb" src="/assets/proof/ohao_street_night.jpg" alt="Ohao Engine real-time frame: a cobbled street at night, lit by street lamps and shop windows, with baked and ray-traced light" loading="lazy" width="1280" height="720" />
+          <div class="project-media-row">
+            <img src="/assets/proof/ohao_street_afternoon.jpg" alt="The same street in afternoon sun, Ohao's real-time frame" loading="lazy" />
+            <img src="/assets/proof/ohao_glass_pt.jpg" alt="Glass objects rendered by Ohao's path tracer" loading="lazy" />
+          </div>
+        </div>
         <div class="project-body">
           <h3>Ohao Engine</h3>
-          <div class="meta">I wrote it in C++ as a Vulkan renderer. Now I'm turning it into an agentic 3D engine.</div>
-          <p>I wrote Ohao in C++ as a Vulkan renderer, with fast deferred lighting and slower path tracing. Now I'm upgrading it into an agentic 3D engine, so they can train interesting stuff natively in it. The source is private for now, because public code is scraped into AI training data. The renders are public.</p>
+          <div class="meta">C++20 · Vulkan 1.3 · Slang · ray-traced and baked GI · ECS · MCP</div>
+          <p>Ohao is my C++20/Vulkan game engine, about 120K lines, written solo. The renderer mixes baked and ray-traced global illumination, and a path tracer referees every lighting change. When a wall breaks, the light follows within 17 frames, and a background rebake takes over. Agents drive the whole engine over MCP: they load, edit, play, capture and bake scenes. The source is private for now, because public code is scraped into AI training data. The renders and the book are public.</p>
           <div class="project-tags"><span class="project-tag">Graphics</span></div>
           <a href="https://qervas.github.io/ohao_engine_showcase/" target="_blank" rel="noopener">Showcase ↗</a>
           <a href="https://qervas.github.io/ohao_engine_showcase/book/" target="_blank" rel="noopener">Book ↗</a>
