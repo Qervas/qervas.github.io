@@ -1,0 +1,26 @@
+---
+layout: layouts/base.njk
+pageType: project
+---
+      <article class="post project-article">
+        <p class="project-article-kicker"><a href="{{ backHref or '/#featured-work' }}">{{ backLabel or 'Work' }}</a></p>
+        <h1 class="project-article-title">{{ title }}</h1>
+        {% if meta %}<p class="project-article-meta">{{ meta }}</p>{% endif %}
+        {% if video %}
+        <video class="project-article-cover" controls playsinline preload="metadata" poster="{{ cover }}" aria-label="{{ coverAlt or title }}">
+          <source src="{{ video }}" type="video/mp4">
+        </video>
+        {% elif cover %}
+        <img class="project-article-cover" src="{{ cover }}" alt="{{ coverAlt or title }}" width="1440" height="1000" />
+        {% endif %}
+        <div class="posts-article-body">
+{{ content | safe }}
+        </div>
+        {% if links %}
+        <p class="project-article-links">
+          {% for link in links %}
+          <a href="{{ link.href }}"{% if link.external %} target="_blank" rel="noopener"{% endif %}>{{ link.label }}{% if link.external %} ↗{% endif %}</a>
+          {% endfor %}
+        </p>
+        {% endif %}
+      </article>

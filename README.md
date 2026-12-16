@@ -2,7 +2,7 @@
 
 Portfolio for [Shaoxuan (Frank) Yin](https://qervas.github.io/). Built with [Eleventy 3](https://www.11ty.dev/). Source lives in `src/`; the site is compiled to `_site/`.
 
-The public site is a lab-notebook gallery: warm paper, an identity column, and work as cover cards. The homepage leads with NIUA as AI fullstack. Graphics and the thesis stay further down as earlier records. Journal entries at `/posts/` are text notes, list pages do not show per-entry thumbnails.
+The public site is a lab-notebook gallery: warm paper, an identity column, and work as cover cards. The homepage leads with current work: NIUA, Ohao Engine, and Train of Thought. Older graphics and the thesis stay further down under Earlier. Journal entries at `/posts/` are text notes, list pages do not show per-entry thumbnails.
 
 ## Preview locally
 
@@ -21,7 +21,7 @@ This is a user site (`qervas.github.io`). In the repo **Settings → Pages**, se
 
 ## Authoring
 
-- **Work** (homepage `/`) is Nunjucks under `src/` + `src/_includes/work/`.
+- **Work** (homepage `/`) is Nunjucks under `src/` + `src/_includes/work/`. Each project also has a short article in `src/work/`, published at `/work/<slug>/`.
 - **Journal** is `/posts/`. Add an entry as Markdown in `src/journal/`:
 
   ```markdown
