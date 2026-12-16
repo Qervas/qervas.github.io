@@ -4,7 +4,7 @@ title: NIUA
 description: I built NIUA as a gate that checks AI-made robots, motion, and 3D scenes and returns a signed pass or fail receipt.
 meta: Gate that proves AI-made robots, motion, and 3D scenes before they ship
 backHref: /#post-niua
-backLabel: Now
+backLabel: Current Work
 cover: /assets/proof/niua-hero.jpg
 coverAlt: NIUA gate page, a Unitree G1 motion check with a pass receipt
 links:

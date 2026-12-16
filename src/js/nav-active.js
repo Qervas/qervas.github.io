@@ -1,7 +1,7 @@
 /* nav-active.js, dock + tabs + running head follow the section in view */
 (function () {
   const NAMES = {
-    "featured-work": "Now",
+    "featured-work": "Current",
     projects: "Earlier",
     experience: "Experience",
     skills: "Skills",

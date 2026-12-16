@@ -4,7 +4,7 @@ title: Ohao Engine
 description: A game engine built for AI agents, with a Vulkan renderer and a path tracer that checks it.
 meta: A C++20 / Vulkan game engine that AI agents can drive, with a real-time renderer checked against its own path tracer.
 backHref: /#post-ohao
-backLabel: Now
+backLabel: Current Work
 cover: /assets/proof/ohao_after_rain.webp
 coverAlt: Ohao Engine, a rainy night street rendered with the real-time path tracer
 links:

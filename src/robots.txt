@@ -1,0 +1,18 @@
+# AI training crawlers are asked not to collect this site. Search engines and people are welcome.
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: anthropic-ai
+User-agent: CCBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: Bytespider
+User-agent: meta-externalagent
+User-agent: Amazonbot
+User-agent: cohere-ai
+User-agent: Diffbot
+User-agent: Omgilibot
+User-agent: PerplexityBot
+Disallow: /
+
+User-agent: *
+Allow: /

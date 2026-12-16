@@ -7,7 +7,7 @@
     "Qervas"
   ],
   "url": "https://qervas.github.io/",
-  "jobTitle": "Agent systems engineer",
+  "jobTitle": "Graphics, Simulation & Agent Systems Engineer",
   "alumniOf": [
     {
       "@type": "CollegeOrUniversity",
@@ -19,7 +19,10 @@
     }
   ],
   "sameAs": [
+    "https://ohao.tech/",
+    "https://huggingface.co/Qervas",
     "https://github.com/Qervas",
+    "https://github.com/OhaoTech",
     "https://www.linkedin.com/in/sxyin/",
     "https://frankyin17.itch.io/",
     "https://www.youtube.com/@frankyin8509"
