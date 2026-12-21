@@ -6,7 +6,7 @@ meta: Version 0.399.0 · Windows x64 · CUDA PTX · Vulkan SPIR-V · private sou
 backHref: /#post-ohao-lang
 backLabel: Current Work
 cover: /assets/proof/ohao_lang_boulevard_night.webp
-coverAlt: Boulevard at night, a red coupe on a wet city street, rendered in real time by ohao-lang
+coverAlt: Boulevard at night, a red coupe from the rear three-quarter, OH-364 plate and tail lights reflected in wet asphalt, rendered in real time by ohao-lang
 ---
 
 ohao-lang 0.399.0 is a self-hosted native compute language for Windows x64. The compiler, ohaoc, is written in ohao itself. It emits native Windows x64 machine code (PE), CUDA PTX, Vulkan SPIR-V, and freestanding Linux x64/ARM64 ELF64 binaries directly, without a C++ compiler, LLVM, an external assembler, or a linker.
