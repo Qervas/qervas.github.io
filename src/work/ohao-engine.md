@@ -5,8 +5,8 @@ description: A game engine built for AI agents, with a Vulkan renderer and a pat
 meta: A C++20 / Vulkan game engine that AI agents can drive, with a real-time renderer checked against its own path tracer.
 backHref: /#post-ohao
 backLabel: Current Work
-cover: /assets/proof/ohao_after_rain.webp
-coverAlt: Ohao Engine, a rainy night street rendered with the real-time path tracer
+cover: /assets/proof/ohao_kitchen.webp
+coverAlt: Ohao Engine, a kitchen with wood cabinets, a tiled backsplash, and daylight through the window
 links:
   - label: Showcase
     href: https://qervas.github.io/ohao_engine_showcase/
@@ -24,9 +24,17 @@ I am building a customized game engine in C++20 and Vulkan. Most engines are bui
 
 **Games as modules.** A game is a library built against the engine's SDK, loaded at start and reloaded live with its state carried across. The first game is a first-person combat slice with enemies that see, chase and shoot, and a round that restarts to its first frame bit for bit.
 
+## Kitchen
+
+The cover is a kitchen: wood cabinets, a diamond tile backsplash, a fridge with magnets, a kettle on the counter, and daylight through the window. The second frame is the same room in a colder grey dressing, with pale cabinets and a grey counter.
+
+![The same kitchen in a colder grey dressing, pale cabinets and a grey counter](/assets/proof/ohao_kitchen_new.webp)
+
 ## After Rain
 
-A delivery truck has pulled up under the lanterns of Moonlight Arcade, across from a late-night food stall. The cover and both close-ups are rendered by Ohao's real-time path tracer with DLSS Ray Reconstruction. On the showcase you can drag across the wet road to compare it with the hybrid frame at the same instant.
+A delivery truck has pulled up under the lanterns of Moonlight Arcade, across from a late-night food stall. The street and both close-ups are rendered by Ohao's real-time path tracer with DLSS Ray Reconstruction. On the showcase you can drag across the wet road to compare it with the hybrid frame at the same instant.
+
+![A rainy night street under the lanterns of Moonlight Arcade](/assets/proof/ohao_after_rain.webp)
 
 ![Night delivery, blue light from the vending machines spills across the cab](/assets/proof/ohao_after_rain_cab.webp)
 
