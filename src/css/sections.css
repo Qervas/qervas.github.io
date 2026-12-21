@@ -20,6 +20,7 @@
 }
 
 .feed-section[data-section="featured-work"] { --section-accent: var(--sec-featured); }
+.feed-section[data-section="thesis"] { --section-accent: var(--sec-projects); }
 .feed-section[data-section="projects"] { --section-accent: var(--sec-projects); }
 .feed-section[data-section="experience"] { --section-accent: var(--sec-experience); }
 .feed-section[data-section="skills"] { --section-accent: var(--sec-skills); }
@@ -121,6 +122,7 @@
 }
 
 html[data-current-section="featured-work"] { --running-accent: var(--sec-featured); }
+html[data-current-section="thesis"] { --running-accent: var(--sec-projects); }
 html[data-current-section="projects"] { --running-accent: var(--sec-projects); }
 html[data-current-section="experience"] { --running-accent: var(--sec-experience); }
 html[data-current-section="skills"] { --running-accent: var(--sec-skills); }

@@ -2,9 +2,9 @@
 layout: layouts/project.njk
 title: Neural Rendering Dataset
 description: CamMatrixCapture, my MSc thesis at Linköping. 12-camera sync, a public 209 GB dataset, and a comparison of 3D Gaussian Splatting and NeRF on reflective surfaces.
-meta: Earlier · MSc thesis · Linköping · 2026
+meta: MSc thesis · Linköping · 2026
 backHref: /#post-thesis
-backLabel: Earlier
+backLabel: Master's Thesis
 cover: /assets/proof/thesis_objects_overview.png
 coverAlt: Studio capture set for the neural rendering thesis
 links:

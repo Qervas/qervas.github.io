@@ -159,8 +159,13 @@
   grid-template-columns: 1fr 1fr;
   gap: 6px;
 }
+.project-media-row--3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
 .project-media-row img {
+  display: block;
   width: 100%;
+  height: auto;
   aspect-ratio: 16 / 11;
   object-fit: cover;
   border-radius: 12px;

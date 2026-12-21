@@ -598,6 +598,9 @@ body {
   gap: 26px 18px;
   padding: 12px 4px 12px;
 }
+.project-grid--single {
+  grid-template-columns: minmax(0, 1fr);
+}
 .project-item,
 [data-theme="light"] .project-item {
   display: flex;
@@ -699,6 +702,9 @@ body {
   text-transform: uppercase;
 }
 .project-media-row img { border-radius: 8px; }
+.project-media-row--3 img {
+  aspect-ratio: 16 / 10;
+}
 
 /* experience + education notes */
 .entry {
