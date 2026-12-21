@@ -30,6 +30,20 @@ The cover is a kitchen: wood cabinets, a diamond tile backsplash, a fridge with 
 
 ![The same kitchen in a colder grey dressing, pale cabinets and a grey counter](/assets/proof/ohao_kitchen_new.webp)
 
+## Forest, weapons, cloth
+
+Sunrise fog through the trunks, ferns held in shallow focus, and a stand of trees with the near foliage soft. Four weapon models under dark studio light. A skirt cloth contact sheet, fold interpolation before and after.
+
+![Volumetric sunrise fog through a forest of tall trunks and ferns](/assets/proof/ohao_forest_sunrise.webp)
+
+![Fern fronds in shallow depth of field against a misty forest](/assets/proof/ohao_ferns_dof.webp)
+
+![Sunlit forest trunks with shallow depth of field in the foreground foliage](/assets/proof/ohao_forest_trunks.webp)
+
+![Four weapon models in dark studio lighting, showing metal, wood, and polymer materials](/assets/proof/ohao_weapons_pbr.webp)
+
+![Skirt cloth simulation contact sheet, fold interpolation before and after](/assets/proof/ohao_skirt_cloth.webp)
+
 ## After Rain
 
 A delivery truck has pulled up under the lanterns of Moonlight Arcade, across from a late-night food stall. The street and both close-ups are rendered by Ohao's real-time path tracer with DLSS Ray Reconstruction. On the showcase you can drag across the wet road to compare it with the hybrid frame at the same instant.

@@ -705,6 +705,12 @@ body {
 .project-media-row--3 img {
   aspect-ratio: 16 / 10;
 }
+.project-media-showcase .project-media-wide,
+.project-media-showcase .project-media-row img {
+  aspect-ratio: auto;
+  object-fit: contain;
+  border-radius: 8px;
+}
 
 /* experience + education notes */
 .entry {
