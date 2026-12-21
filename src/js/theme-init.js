@@ -1,4 +1,4 @@
-/* Apply theme before paint. Paper notebook unless a choice is stored. */
+/* Apply theme before paint. Studio dark unless a choice is stored. */
 
 (function () {
   try {
@@ -9,14 +9,14 @@
     } else if (mode === 'system') {
       resolved = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
     } else {
-      mode = 'light';
-      resolved = 'light';
+      mode = 'dark';
+      resolved = 'dark';
     }
     document.documentElement.setAttribute('data-theme', resolved);
     document.documentElement.setAttribute('data-theme-mode', mode);
     document.documentElement.style.colorScheme = resolved;
   } catch (e) {
-    document.documentElement.setAttribute('data-theme', 'light');
-    document.documentElement.setAttribute('data-theme-mode', 'light');
+    document.documentElement.setAttribute('data-theme', 'dark');
+    document.documentElement.setAttribute('data-theme-mode', 'dark');
   }
 })();

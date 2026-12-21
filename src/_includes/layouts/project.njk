@@ -6,12 +6,21 @@ pageType: project
         <p class="project-article-kicker"><a href="{{ backHref or '/#featured-work' }}">{{ backLabel or 'Work' }}</a></p>
         <h1 class="project-article-title">{{ title }}</h1>
         {% if meta %}<p class="project-article-meta">{{ meta }}</p>{% endif %}
+        {% if pills %}
+        <div class="meta-pills" aria-label="{{ title }} facts">
+          {% for pill in pills %}
+          <span class="meta-pill">{{ pill }}</span>
+          {% endfor %}
+        </div>
+        {% endif %}
         {% if video %}
         <video class="project-article-cover" controls playsinline preload="metadata" poster="{{ cover }}" aria-label="{{ coverAlt or title }}">
           <source src="{{ video }}" type="video/mp4">
         </video>
         {% elif cover %}
-        <img class="project-article-cover" src="{{ cover }}" alt="{{ coverAlt or title }}" width="1440" height="1000" />
+        <figure class="project-article-frame">
+          <img class="project-article-cover" src="{{ cover }}" alt="{{ coverAlt or title }}" width="1920" height="1080" decoding="async" />
+        </figure>
         {% endif %}
         <div class="posts-article-body">
 {{ content | safe }}

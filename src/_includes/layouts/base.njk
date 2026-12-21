@@ -6,6 +6,8 @@
 <body class="page-{{ pageType or 'work' }}">
   <script src="/js/js-flag.js"></script>
   <a class="skip-link" href="#main-content">Skip to content</a>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <div class="studio-ambient" aria-hidden="true"></div>
 
   <div class="app">
     <div class="lab-col">
@@ -37,6 +39,7 @@
 {% include "chrome/lightbox.njk" %}
 
   <script src="/js/lightbox.js" defer></script>
+  <script src="/js/studio.js" defer></script>
   <script src="/js/thesis.js" defer></script>
   <script src="/js/github-contrib.js" defer></script>
   <script src="/js/theme.js" defer></script>

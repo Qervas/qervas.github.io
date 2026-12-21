@@ -1,5 +1,10 @@
-  <div class="lightbox" id="lightbox" aria-hidden="true">
-    <img id="lb-img" alt="" />
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lb-caption">
+    <div class="lightbox-stage">
+      <button type="button" class="lightbox-nav lightbox-prev" id="lb-prev" aria-label="Previous render">‹</button>
+      <img id="lb-img" alt="" />
+      <button type="button" class="lightbox-nav lightbox-next" id="lb-next" aria-label="Next render">›</button>
+    </div>
     <p class="lightbox-caption" id="lb-caption"></p>
-    <span class="lightbox-close">Click anywhere · ESC to close</span>
-  </div>
+    <p class="lightbox-hint">Esc to close · ← → to move</p>
+    <button type="button" class="lightbox-close" id="lb-close" aria-label="Close viewer">Close</button>
+  </dialog>
