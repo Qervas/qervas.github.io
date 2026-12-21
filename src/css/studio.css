@@ -466,6 +466,7 @@ html.js .reveal.is-in {
   -webkit-backdrop-filter: blur(10px);
 }
 .lightbox-stage {
+  position: relative;
   display: grid;
   grid-template-columns: auto minmax(0, 1fr) auto;
   align-items: center;
@@ -661,5 +662,4 @@ html.js .reveal.is-in {
   }
   .lightbox-prev { left: 10px; }
   .lightbox-next { right: 10px; }
-  .lightbox { position: relative; }
 }

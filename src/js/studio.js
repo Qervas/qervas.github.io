@@ -11,10 +11,20 @@
     progress.style.transform = "scaleX(" + ratio + ")";
   }
 
-  if (progress && !CSS.supports("animation-timeline", "scroll()")) {
-    setProgress();
-    window.addEventListener("scroll", setProgress, { passive: true });
-    window.addEventListener("resize", setProgress);
+  const motionQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
+  function progressNeedsScript() {
+    return !CSS.supports("animation-timeline", "scroll()") || motionQuery.matches;
+  }
+  if (progress) {
+    const syncProgress = function () {
+      if (progressNeedsScript()) setProgress();
+    };
+    syncProgress();
+    window.addEventListener("scroll", syncProgress, { passive: true });
+    window.addEventListener("resize", syncProgress);
+    if (typeof motionQuery.addEventListener === "function") {
+      motionQuery.addEventListener("change", syncProgress);
+    }
   }
 
   if (header) {
