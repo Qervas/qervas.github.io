@@ -222,10 +222,10 @@ body {
 .project-item--spotlight > .project-thumb,
 .project-item--spotlight > img.project-thumb {
   width: 100%;
-  height: 100%;
-  max-height: 420px;
-  min-height: 280px;
-  object-fit: contain;
+  height: 200px;
+  max-height: 200px;
+  min-height: 0;
+  object-fit: cover;
   border-radius: 0;
   border: none;
   background: #050608;
@@ -239,15 +239,12 @@ body {
 
 .render-bento {
   display: grid;
-  grid-template-columns: 1.2fr 1fr;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   grid-template-areas:
-    "kitchen kitchen"
-    "sunrise ferns"
-    "trunks weapons"
-    "cloth cloth";
-  align-items: stretch;
+    "kitchen kitchen kitchen kitchen kitchen"
+    "sunrise ferns trunks weapons cloth";
   gap: 8px;
-  align-items: start;
+  margin-top: 12px;
 }
 .render-tile--kitchen { grid-area: kitchen; }
 .render-tile--sunrise { grid-area: sunrise; }
@@ -255,11 +252,20 @@ body {
 .render-tile--trunks { grid-area: trunks; }
 .render-tile--weapons { grid-area: weapons; }
 .render-tile--cloth { grid-area: cloth; }
+.render-tile--kitchen { height: 210px; }
+.render-tile--sunrise,
+.render-tile--ferns,
+.render-tile--trunks,
+.render-tile--weapons,
+.render-tile--cloth { height: 112px; }
+.render-bento .render-tile img,
 .render-tile--cloth img {
-  width: auto;
-  max-width: min(100%, 560px);
-  max-height: 420px;
-  margin: 0 auto;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  object-fit: cover;
 }
 
 .render-tile {
@@ -316,27 +322,37 @@ body {
 
 .project-item > .project-thumb,
 .project-item > img.project-thumb,
+.project-item > video.project-thumb,
 .project-media-stack > .project-thumb,
 .project-media-row img {
-  aspect-ratio: auto;
-  max-height: none;
+  aspect-ratio: 16 / 10;
+  width: 100%;
+  height: 200px;
+  max-height: 200px;
   min-height: 0;
-  height: auto;
-  object-fit: contain;
+  object-fit: cover;
   border-radius: 10px;
   border: 1px solid var(--rule);
   background: var(--studio-mat);
+}
+.project-media-row img {
+  height: 112px;
+  max-height: 112px;
 }
 
 .project-item--cinematic .render-tile--bleed {
   border: none;
   border-radius: 14px 14px 0 0;
 }
+.project-item--cinematic .render-tile--bleed {
+  height: 220px;
+}
 .project-item--cinematic .render-tile--bleed img {
   width: 100%;
-  height: auto;
+  height: 100%;
+  max-height: 220px;
   aspect-ratio: auto;
-  object-fit: contain;
+  object-fit: cover;
 }
 
 .project-media-stack,
@@ -394,10 +410,17 @@ body {
   border-radius: 14px;
   background: var(--studio-mat);
 }
-.project-article-cover {
-  margin: 0;
+.project-article-cover,
+video.project-article-cover {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 400px;
+  margin: 0 auto;
   border: none;
   border-radius: 0;
+  object-fit: contain;
+  background: var(--studio-mat);
 }
 .project-article-title {
   font-size: clamp(2rem, 4vw, 3rem);
@@ -406,6 +429,11 @@ body {
   margin: 18px 0;
 }
 .posts-article-body .posts-figure img {
+  width: auto;
+  max-width: 100%;
+  max-height: 400px;
+  margin: 0 auto;
+  object-fit: contain;
   border: 1px solid var(--rule);
   border-radius: 12px;
 }
@@ -627,33 +655,53 @@ html.js .reveal.is-in {
   .project-item--spotlight > .project-thumb,
   .project-item--spotlight > img.project-thumb {
     min-height: 0;
-    max-height: none;
-    height: auto;
+    height: 170px;
+    max-height: 170px;
   }
   .project-item--spotlight .project-body {
     padding: 16px 18px 18px;
+  }
+  .project-item > .project-thumb,
+  .project-item > img.project-thumb,
+  .project-item > video.project-thumb,
+  .project-media-stack > .project-thumb {
+    height: 170px;
+    max-height: 170px;
+  }
+  .project-item--cinematic .render-tile--bleed,
+  .project-item--cinematic .render-tile--bleed img {
+    height: 170px;
+    max-height: 170px;
+  }
+  .project-article-cover,
+  video.project-article-cover,
+  .posts-article-body .posts-figure img {
+    max-height: 240px;
   }
   .render-bento {
     grid-template-columns: 1fr 1fr;
     grid-template-areas:
       "kitchen kitchen"
-      "sunrise sunrise"
-      "ferns trunks"
-      "weapons weapons"
+      "sunrise ferns"
+      "trunks weapons"
       "cloth cloth";
   }
+  .render-tile--kitchen { height: 200px; }
+  .render-tile--sunrise,
+  .render-tile--ferns,
+  .render-tile--trunks,
+  .render-tile--weapons,
+  .render-tile--cloth { height: 105px; }
 }
 
 @media (max-width: 640px) {
   .render-bento {
-    grid-template-columns: 1fr;
+    grid-template-columns: 1fr 1fr;
     grid-template-areas:
-      "kitchen"
-      "sunrise"
-      "ferns"
-      "trunks"
-      "weapons"
-      "cloth";
+      "kitchen kitchen"
+      "sunrise ferns"
+      "trunks weapons"
+      "cloth cloth";
   }
   .lightbox-stage { grid-template-columns: 1fr; }
   .lightbox-nav {
