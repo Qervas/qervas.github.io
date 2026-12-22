@@ -2,6 +2,7 @@
 (function () {
   const NAMES = {
     "featured-work": "Current",
+    thesis: "Thesis",
     projects: "Earlier",
     experience: "Experience",
     skills: "Skills",

@@ -159,13 +159,32 @@
   grid-template-columns: 1fr 1fr;
   gap: 6px;
 }
+.project-media-row--3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
 .project-media-row img {
+  display: block;
   width: 100%;
+  height: auto;
   aspect-ratio: 16 / 11;
   object-fit: cover;
   border-radius: 12px;
   border: 1px solid var(--rule);
   background: var(--surface);
+}
+.project-media-showcase .project-media-wide,
+.project-media-showcase .project-media-row img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: auto;
+  object-fit: contain;
+  border-radius: 8px;
+  border: 1px solid var(--rule);
+  background: #12100c;
+}
+.project-media-showcase .project-media-sheet {
+  background: #1a2230;
 }
 
 .project-body {

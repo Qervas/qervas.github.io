@@ -17,7 +17,7 @@
       const t = localStorage.getItem(KEY);
       if (t === 'light' || t === 'dark' || t === 'system') return t;
     } catch (e) { /* private mode */ }
-    return 'light';
+    return 'dark';
   }
 
   function resolve(mode) {

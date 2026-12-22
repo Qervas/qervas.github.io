@@ -2,7 +2,7 @@
 
 Portfolio for [Shaoxuan (Frank) Yin](https://qervas.github.io/). Built with [Eleventy 3](https://www.11ty.dev/). Source lives in `src/`; the site is compiled to `_site/`.
 
-The public site is a lab-notebook gallery: warm paper, an identity column, and work as cover cards. The homepage leads with current work: NIUA, Ohao Engine, and Train of Thought. Older graphics and the thesis stay further down under Earlier. Journal entries at `/posts/` are text notes, list pages do not show per-entry thumbnails.
+The public site is a dark studio gallery: an identity column, a glass header, and work as framed renders. The homepage leads with current work: Ohao Engine, ohao-lang, and NIUA. The master's thesis sits alone below that, and Train of Thought plus the older graphics stay under Earlier. Journal entries at `/posts/` are text notes, list pages do not show per-entry thumbnails.
 
 ## Preview locally
 

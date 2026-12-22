@@ -4,7 +4,7 @@ title: Train of Thought
 description: One street at night, three memories, seven endings. I produced and directed Train of Thought for the 2026 Epic MegaJam, and I playtested it.
 meta: Epic MegaJam 2026 · Unreal Engine 5
 backHref: /#post-train-of-thought
-backLabel: Current Work
+backLabel: Earlier
 cover: /assets/proof/train-of-thought-street.jpg
 coverAlt: Night street in Train of Thought, outside door 14, Lin's light is on
 links:
