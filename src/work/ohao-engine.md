@@ -26,11 +26,13 @@ I am building a customized game engine in C++20 and Vulkan. Most engines are bui
 
 ## Cinematic frames
 
-The cover is a frame from the first-person game built on Ohao: a video call in the kitchen during the opening cinematic. The second frame is a stew pot on the stove, with a hand stirring. A later frame is a first-person view across a ruined city battlefield, with the weapon low in the frame.
+The cover is a frame from the first-person game built on Ohao: a video call in the kitchen during the opening cinematic. The second frame is a stew pot on the stove, with a hand stirring. A later frame is a first-person view across a ruined city battlefield, with the weapon low in the frame. A six-panel sheet shows interior scenes from the same game: living rooms, a dresser, a kitchen counter, a dining table, and a bookshelf.
 
 ![A stew pot on the stove with a hand stirring](/assets/proof/ohao_cinematic_stew.webp)
 
 ![First-person view across a ruined city, with the weapon low in the frame](/assets/proof/ohao_cinematic_battlefield.webp)
+
+![Interior scenes: living rooms, a dresser, a kitchen counter, a dining table, and a bookshelf](/assets/proof/ohao_interior_sheet.webp)
 
 ## Forest, weapons, cloth
 
