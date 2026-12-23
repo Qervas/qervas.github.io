@@ -5,8 +5,8 @@ description: A game engine built for AI agents, with a Vulkan renderer and a pat
 meta: A C++20 / Vulkan game engine that AI agents can drive, with a real-time renderer checked against its own path tracer.
 backHref: /#post-ohao
 backLabel: Current Work
-cover: /assets/proof/ohao_kitchen.webp
-coverAlt: Ohao Engine, a kitchen with wood cabinets, a tiled backsplash, and daylight through the window
+cover: /assets/proof/ohao_cinematic_call.webp
+coverAlt: A video call in the kitchen, with in-game dialogue and call controls
 links:
   - label: Showcase
     href: https://qervas.github.io/ohao_engine_showcase/
@@ -24,11 +24,13 @@ I am building a customized game engine in C++20 and Vulkan. Most engines are bui
 
 **Games as modules.** A game is a library built against the engine's SDK, loaded at start and reloaded live with its state carried across. The first game is a first-person combat slice with enemies that see, chase and shoot, and a round that restarts to its first frame bit for bit.
 
-## Kitchen
+## Cinematic frames
 
-The cover is a kitchen: wood cabinets, a diamond tile backsplash, a fridge with magnets, a kettle on the counter, and daylight through the window. The second frame is the same room in a colder grey dressing, with pale cabinets and a grey counter.
+The cover is a frame from the first-person game built on Ohao: a video call in the kitchen during the opening cinematic. The second frame is a stew pot on the stove, with a hand stirring. A later frame is a first-person view across a ruined city battlefield, with the weapon low in the frame.
 
-![The same kitchen in a colder grey dressing, pale cabinets and a grey counter](/assets/proof/ohao_kitchen_new.webp)
+![A stew pot on the stove with a hand stirring](/assets/proof/ohao_cinematic_stew.webp)
+
+![First-person view across a ruined city, with the weapon low in the frame](/assets/proof/ohao_cinematic_battlefield.webp)
 
 ## Forest, weapons, cloth
 
