@@ -10,8 +10,9 @@
               <div class="entry-period">Feb 2026 to Jun 2026</div>
             </div>
             <ul>
-              <li>GPU physics runtime coupling an <strong>MLS-MPM</strong> solver to <strong>3D Gaussian Splatting</strong> on a multi-GPU A100 server, a scanned scene can deform, fracture, and flow. <strong>~2.25× end-to-end speedup</strong> via CUDA-graph capture and mass-conserving particle reduction.</li>
-              <li>Pipeline in <strong>Taichi</strong>, <strong>NVIDIA Warp</strong>, and <strong>CUDA</strong>, with a FastAPI + React workbench for streaming splat playback.</li>
+              <li>Made scanned 3D scenes behave like physical objects, so they can deform, fracture and flow. I coupled an MLS-MPM physics solver to 3D Gaussian Splatting on a multi-GPU A100 server.</li>
+              <li>Made it <strong>about 2.25× faster</strong> end to end, with about 2.5× less GPU memory at 500k particles.</li>
+              <li>Python, NVIDIA Warp, Taichi and CUDA, with a browser workbench for playing back the results.</li>
             </ul>
           </article>
 
@@ -24,7 +25,7 @@
               <div class="entry-period">Aug 2022 to Sep 2022</div>
             </div>
             <ul>
-              <li>Moved a Qt 3D medical viewer from legacy OpenGL to modern OpenGL, shader programs, VBOs, current state management.</li>
-              <li>Custom C++ protocol for client-to-backend data.</li>
+              <li>Moved a Qt 3D medical viewer from legacy OpenGL to modern OpenGL.</li>
+              <li>Wrote the C++ network protocol between the viewer and its backend.</li>
             </ul>
           </article>
