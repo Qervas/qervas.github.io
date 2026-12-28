@@ -24,6 +24,8 @@ I am building a customized game engine in C++20 and Vulkan. Most engines are bui
 
 **Games as modules.** A game is a library built against the engine's SDK, loaded at start and reloaded live with its state carried across. The first game is a first-person combat slice with enemies that see, chase and shoot, and a round that restarts to its first frame bit for bit.
 
+**The shooter.** That slice has grown into a first-person shooter. It has a story campaign, whose scenes and missions are plain JSON files, and 5v5 team matches against bots, with loadouts and a gunsmith where every attachment gives something up for what it adds. There is no network play yet.
+
 ## Cinematic frames
 
 The cover is a frame from the first-person game built on Ohao: a video call in the kitchen during the opening cinematic. The second frame is a stew pot on the stove, with a hand stirring. A later frame is a first-person view across a ruined city battlefield, with the weapon low in the frame. A six-panel sheet shows interior scenes from the same game: living rooms, a dresser, a kitchen counter, a dining table, and a bookshelf.
