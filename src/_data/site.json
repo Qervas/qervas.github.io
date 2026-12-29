@@ -4,8 +4,8 @@
   "aka": "Frank",
   "handle": "@qervas",
   "url": "https://qervas.github.io",
-  "description": "I build real-time 3D: my own C++20 and Vulkan game engine, GPU physics in CUDA, and capture software for 3D reconstruction. MSc from Linköping University, 2026. Looking for a graphics, engine or simulation job.",
-  "ogDescription": "I build real-time 3D: my own C++20 and Vulkan game engine, GPU physics in CUDA, and capture software for 3D reconstruction. MSc from Linköping University, 2026. Looking for a graphics, engine or simulation job.",
+  "description": "I build real-time 3D: my own C++20 and Vulkan game engine, GPU physics in CUDA, and neural rendering datasets for 3D reconstruction. MSc from Linköping University, 2026. Looking for a graphics, engine or simulation job.",
+  "ogDescription": "I build real-time 3D: my own C++20 and Vulkan game engine, GPU physics in CUDA, and neural rendering datasets for 3D reconstruction. MSc from Linköping University, 2026. Looking for a graphics, engine or simulation job.",
   "ogImage": "https://qervas.github.io/assets/profile/share.jpg",
   "ogImageAlt": "A rainy night street rendered in Ohao Engine",
   "author": "Shaoxuan (Frank) Yin"
