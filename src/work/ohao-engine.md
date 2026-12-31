@@ -5,8 +5,9 @@ description: A game engine built for AI agents, with a Vulkan renderer and a pat
 meta: A C++20 / Vulkan game engine that AI agents can drive, with a real-time renderer checked against its own path tracer.
 backHref: /#post-ohao
 backLabel: Current Work
-cover: /assets/proof/ohao_cinematic_call.webp
-coverAlt: A video call in the kitchen, with in-game dialogue and call controls
+cover: /assets/proof/ohao_dancer_spin.jpg
+coverAlt: The Dancer, a 40-second film with sound. A woman in a red dress spins in shallow black water
+video: https://qervas.github.io/ohao_engine_showcase/film/the-dancer.mp4
 links:
   - label: Showcase
     href: https://qervas.github.io/ohao_engine_showcase/
@@ -26,19 +27,19 @@ I am building a customized game engine in C++20 and Vulkan. Most engines are bui
 
 **The shooter.** That slice has grown into a first-person shooter. It has a story campaign, whose scenes and missions are plain JSON files, and 5v5 team matches against bots, with loadouts and a gunsmith where every attachment gives something up for what it adds. There is no network play yet.
 
-## Cinematic frames
+## The Dancer
 
-The cover is a frame from the first-person game built on Ohao: a video call in the kitchen during the opening cinematic. The second frame is a stew pot on the stove, with a hand stirring. A later frame is a first-person view across a ruined city battlefield, with the weapon low in the frame. A six-panel sheet shows interior scenes from the same game: living rooms, a dresser, a kitchen counter, a dining table, and a bookshelf.
+The film at the top of this page is 40 seconds long. A woman in a red dress dances alone in shallow black water. The dress, hair and water are simulated, and Ohao's offline path tracer rendered every frame on my laptop. It is not real time: 888 frames took about 4 hours, plus simulation and denoising.
 
-![A stew pot on the stove with a hand stirring](/assets/proof/ohao_cinematic_stew.webp)
+The spin was not right at first. In the first version she turned only once, and the skirt stood out flat like a plate. I work with AI agents on the engine and the film. I decide what gets made, and I send it back until it looks right.
 
-![First-person view across a ruined city, with the weapon low in the frame](/assets/proof/ohao_cinematic_battlefield.webp)
+![A close-up of the dancer as her hair sweeps past her face](/assets/proof/ohao_dancer_hair.jpg)
 
-![Interior scenes: living rooms, a dresser, a kitchen counter, a dining table, and a bookshelf](/assets/proof/ohao_interior_sheet.webp)
+Motion capture, edited: Open Motion Project by ACCAD/The Ohio State University, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), and The 100STYLE Dataset - Ian Mason, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Voices, edited: [VocalSet](https://doi.org/10.5281/zenodo.1203819) by Julia Wilkins, Prem Seetharaman, Alison Wahl and Bryan Pardo, CC BY 4.0. Instruments: VSCO 2 CE and University of Iowa Musical Instrument Samples. Character base: MetaHuman by Epic Games. Skin texture made with the help of Grok Imagine.
 
-## Forest, weapons, cloth
+## Forest and weapons
 
-Sunrise fog through the trunks, ferns held in shallow focus, and a stand of trees with the near foliage soft. Four weapon models under dark studio light. A skirt cloth contact sheet, fold interpolation before and after.
+Sunrise fog through the trunks, ferns held in shallow focus, and a stand of trees with the near foliage soft. Four weapon models under dark studio light.
 
 ![Volumetric sunrise fog through a forest of tall trunks and ferns](/assets/proof/ohao_forest_sunrise.webp)
 
@@ -47,8 +48,6 @@ Sunrise fog through the trunks, ferns held in shallow focus, and a stand of tree
 ![Sunlit forest trunks with shallow depth of field in the foreground foliage](/assets/proof/ohao_forest_trunks.webp)
 
 ![Four weapon models in dark studio lighting, showing metal, wood, and polymer materials](/assets/proof/ohao_weapons_pbr.webp)
-
-![Skirt cloth simulation contact sheet, fold interpolation before and after](/assets/proof/ohao_skirt_cloth.webp)
 
 ## After Rain
 
@@ -77,10 +76,6 @@ The same glass in the same material model, rendered two ways. First the frame a 
 OpenPBR's layers in the path tracer: car paint, velvet, brushed metal and lacquered wood.
 
 ![Layered OpenPBR materials, path traced](/assets/proof/ohao_materials_pt.jpg)
-
-The combat slice, 45 steps into the fight: two skinned enemies, the player's arms and rifle, and the HUD.
-
-![The first-person combat slice](/assets/proof/ohao_slice_hud.jpg)
 
 ## Drawing Light
 
